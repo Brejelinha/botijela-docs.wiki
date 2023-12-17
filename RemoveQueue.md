@@ -1,4 +1,4 @@
 ## Description
-Removes the queue with said name
+Removes the queue with mentioned name - staff only
 ## Usage
 $removeQueue (queue's name)
