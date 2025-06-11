@@ -38,7 +38,7 @@ $queue reset
 # Attach Reward
 ### Description
 Links custom reward of the channel to a queue (for automatic adds or completion/removal of items of the queue).  
-The channel owner needs to access [Botijela's Panel](https://www.botijela.brejelinha.net/) to give rewards permissions to the bot  
+The channel owner needs to access [Botijela's Panel](https://botijela.up.railway.app/) to give rewards permissions to the bot  
 If problems, contact Brejelinha for help, at discord or twitch's whisper (both @Brejelinha)
 ### Usage
 $queue attachReward (reward name)
