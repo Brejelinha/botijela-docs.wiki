@@ -3,7 +3,7 @@
 <img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/eua.png" height="15px"> Base queue command, shows the queue with that name.  
 `The words "$queue" in this page are just an example of a queue name`
 
-<img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/br.png" height="15px"> Comando base da fila, mostra a fila com o nome designado.
+<img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/br.png" height="15px"> Comando base da fila, mostra a fila com o nome designado.  
 `As palavras "$queue" nesta página são só um exemplo de nome de uma fila`
 ## Usage
 $queue
@@ -14,17 +14,25 @@ Adds item(s) to the queue (can be multiple) - staff only
 ### Usage
 $queue add (name[])
 
+![queue-add](https://github.com/user-attachments/assets/eb6b205f-e81c-48e7-b58c-9ebe4369ccca)
+
+
 # Complete
 ### Description
 Move item(s) to queue's completed list (can be multiple) - staff only
 ## Usage
 $queue complete (name[])
 
+![queue-complete](https://github.com/user-attachments/assets/bcb072ee-fb5b-4326-9766-082a492518a1)
+
 # Remove
 ### Description
 removes item(s) to the queue (can be multiple) - staff only
 ## Usage
 $queue remove (name[])
+
+![queue-remove](https://github.com/user-attachments/assets/1cd30e97-506d-48ef-bd8c-6a55979a58a2)
+
 
 # Clear
 ### Description
@@ -44,14 +52,25 @@ $queue reset
 The channel **owner** needs to access and login into [Botijela's Panel](https://botijela.up.railway.app/) to give rewards permissions to the bot  
 If problems, contact Brejelinha for help, at discord or twitch's whisper (both @Brejelinha)
 
-<img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/br.png" height="15px"> Linka um resgate do canal em uma fila (para adicionar, remover e completar automaticamente baseado nos resgates feitos).
-O **dono** do canal necessita acessar e fazer login no [Painel do Botijela](https://botijela.up.railway.app/) para dar permissões ao bot de leitura de seus resgates.
+<img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/br.png" height="15px"> Linka um resgate do canal em uma fila (para adicionar, remover e completar automaticamente baseado nos resgates feitos).  
+O **dono** do canal necessita acessar e fazer login no [Painel do Botijela](https://botijela.up.railway.app/) para dar permissões ao bot de leitura de seus resgates.  
 Se encontrar problemas, contate Brejelinha para ajuda, no discord ou sussuro da twitch (ambos @Brejelinha)
 
 ### Usage
 $queue attachReward (reward name)
-![Automatic Adds from redeems](https://github.com/brejelinha/botijela-docs/blob/master/assets/automatic-add.gif)
-![Automatic Completion and Removal](https://github.com/brejelinha/botijela-docs/blob/master/assets/automatic-completion-removal.gif)
+
+| ![automatic-add](https://github.com/user-attachments/assets/e1e7b809-55cf-4a03-9883-4270da8a4537) | ![automatic-completion-removal](https://github.com/user-attachments/assets/8d67cce6-38f2-49c6-8516-6611d45bbc60) |
+|---|---|
+
 
 # List Rewards
 ### Description
+Lists the rewards connected to a queue
+### Usage
+$queue listRewards
+
+# Remove Reward
+### Description
+Use the index of a reward shown at listRewards to dettach it from the queue
+### Usage 
+$queue removeReward (reward index)
