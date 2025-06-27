@@ -62,8 +62,7 @@ Se encontrar problemas, contate Brejelinha para ajuda, no discord ou sussuro da 
 ### Usage
 $queue attachReward (reward name)
 
-
-
+![queue-attachReward](https://github.com/user-attachments/assets/f6cb41f6-d14f-4608-8d2c-bad921f73bf8)
 
 # List Rewards
 ### Description
@@ -71,8 +70,14 @@ Lists the rewards connected to a queue
 ### Usage
 $queue listRewards
 
+![queue-list-rewards](https://github.com/user-attachments/assets/95db2db2-1551-4db9-a491-d5eea3c8d56f)
+
+
 # Remove Reward
 ### Description
 Use the index of a reward shown at listRewards to dettach it from the queue
 ### Usage 
 $queue removeReward (reward index)
+
+![queue-remove-reward](https://github.com/user-attachments/assets/f25974d8-d6eb-4437-84e3-962e180b44a2)
+
