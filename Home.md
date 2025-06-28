@@ -14,6 +14,7 @@ A seção abaixo lista as categorias de comandos e seus links:
 - [prefix](https://github.com/brejelinha/botijela-docs/wiki/prefix)
 - [language](https://github.com/brejelinha/botijela-docs/wiki/language)
 - [translate](https://github.com/brejelinha/botijela-docs/wiki/translate)
+- [timer](https://github.com/Brejelinha/botijela-docs/wiki/Timer)
 
 ## Info
 - [help](https://github.com/brejelinha/botijela-docs/wiki/help)
@@ -27,12 +28,14 @@ A seção abaixo lista as categorias de comandos e seus links:
 
 <img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/eua.png" height="15px"> Queue commands are used with the Queue's Name, The word "queue" below this is just an example of a queue name.  
 <img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/br.png" height="15px">  Comandos de fila são usados através do Nome da Fila, As palavras "queue" abaixo são uma representação de nome de fila
-- [queue](https://github.com/brejelinha/botijela-docs/wiki/queue)
-    - queue [add](https://github.com/brejelinha/botijela-docs/wiki/queue#add)
-    - queue [remove](https://github.com/brejelinha/botijela-docs/wiki/queue#remove)
-    - queue [complete](https://github.com/brejelinha/botijela-docs/wiki/queue#complete)
-    - queue [attachReward](https://github.com/brejelinha/botijela-docs/wiki/queue#attach-reward)
-    - queue [clear/reset](https://github.com/brejelinha/botijela-docs/wiki/queue#clear)
+- [queue](https://github.com/brejelinha/botijela-docs/wiki/Queue)
+    - queue [add](https://github.com/brejelinha/botijela-docs/wiki/Queue#add)
+    - queue [remove](https://github.com/brejelinha/botijela-docs/wiki/Queue#remove)
+    - queue [complete](https://github.com/brejelinha/botijela-docs/wiki/Queue#complete)
+    - queue [clear/reset](https://github.com/brejelinha/botijela-docs/wiki/Queue#clear)
+    - queue [attachReward](https://github.com/brejelinha/botijela-docs/wiki/Queue#attach-reward)
+    - queue [listRewards](https://github.com/Brejelinha/botijela-docs/wiki/Queue#list-rewards)
+    - queue [removeReward](https://github.com/Brejelinha/botijela-docs/wiki/Queue#remove-reward)
 
 ## Fun
 - [enka](https://github.com/brejelinha/botijela-docs/wiki/enka)
@@ -40,4 +43,4 @@ A seção abaixo lista as categorias de comandos e seus links:
 
 ## Dev
 Commands only the dev can use
-- [js](https://github.com/brejelinha/botijela-docs/wiki/js)
+- [run](https://github.com/brejelinha/botijela-docs/wiki/run)
