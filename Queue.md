@@ -57,8 +57,8 @@ $queue reset
 The channel **owner** needs to access and login into [Botijela's Panel](https://botijela.up.railway.app/) to give rewards permissions to the bot  
 If problems, contact Brejelinha for help, at discord or twitch's whisper (both @Brejelinha)
 
-<img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/br.png" height="15px"> Linka um resgate do canal em uma fila (para adicionar, remover e completar automaticamente baseado nos resgates feitos).  
-O **dono** do canal necessita acessar e fazer login no [Painel do Botijela](https://botijela.up.railway.app/) para dar permissões ao bot de leitura de seus resgates.  
+<img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/br.png" height="15px"> Linka um resgate do canal em uma fila (para adicionar, remover e completar itens automaticamente baseado nos resgates feitos).  
+O **dono** do canal necessita acessar e fazer login no [Painel do Botijela](https://botijela.up.railway.app/) para dar permissões de leitura de seus resgates ao bot.  
 Se encontrar problemas, contate Brejelinha para ajuda, no discord ou sussuro da twitch (ambos @Brejelinha)
 
 | ![automatic-add](https://github.com/user-attachments/assets/e1e7b809-55cf-4a03-9883-4270da8a4537) | ![automatic-completion-removal](https://github.com/user-attachments/assets/8d67cce6-38f2-49c6-8516-6611d45bbc60) |
