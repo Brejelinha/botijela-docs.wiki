@@ -12,10 +12,15 @@ $queue
 ### Description
 Adds item(s) to the queue (can be multiple) - staff only
 ### Usage
-$queue add (name[])
+$queue add (name[]) [--priority|p|furafila]
 
 ![queue-add](https://github.com/user-attachments/assets/eb6b205f-e81c-48e7-b58c-9ebe4369ccca)
 
+### Introducing --priority
+<img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/eua.png" height="15px"> If parameter --priority (or --p, --p2w, --furafila) is used while adding an item to the queue, it will go into the priority queue and be shown first in the queue.  
+<img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/br.png" height="15px"> Se o parâmetro --priority (ou --p, --p2w, --furafila) for usado em conjunto com o add, o(s) item(ns) serão adicionados na fila prioritária e serão mostrados no começo da fila. 
+
+![image](https://github.com/user-attachments/assets/8c4b4956-821c-432e-9663-28ac2d25228b)
 
 # Complete
 ### Description
