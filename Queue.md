@@ -61,13 +61,13 @@ If problems, contact Brejelinha for help, at discord or twitch's whisper (both @
 O **dono** do canal necessita acessar e fazer login no [Painel do Botijela](https://botijela.up.railway.app/) para dar permissões de leitura de seus resgates ao bot.  
 Se encontrar problemas, contate Brejelinha para ajuda, no discord ou sussuro da twitch (ambos @Brejelinha)
 
-| ![automatic-add](https://github.com/user-attachments/assets/e1e7b809-55cf-4a03-9883-4270da8a4537) | ![automatic-completion-removal](https://github.com/user-attachments/assets/8d67cce6-38f2-49c6-8516-6611d45bbc60) |
-|---|---|
-
 ### Usage
 $queue attachReward (reward name)
 
 ![queue-attachReward](https://github.com/user-attachments/assets/f6cb41f6-d14f-4608-8d2c-bad921f73bf8)
+
+| ![automatic-add](https://github.com/user-attachments/assets/e1e7b809-55cf-4a03-9883-4270da8a4537) | ![automatic-completion-removal](https://github.com/user-attachments/assets/8d67cce6-38f2-49c6-8516-6611d45bbc60) |
+|---|---|
 
 # List Rewards
 ### Description
