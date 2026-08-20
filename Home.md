@@ -1,3 +1,7 @@
+> **EN:** The Botijela documentation has moved to the [Botijela dashboard](https://botijela.brejelinha.net/wiki). This wiki is kept as a historical archive.
+> **PT:** A documentação do Botijela agora fica no [painel do Botijela](https://botijela.brejelinha.net/wiki). Esta wiki é mantida como arquivo histórico.
+>
+---
 <img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/eua.png" height="15px"> Welcome to the botijela-docs wiki!  
 This wiki is Twitch Bot [Botijela](https://www.twitch.tv/botijela)'s commands and funcionalities documentation.  
 In commands usage section they are prefixed with '$' just as default, but prefix is channel ajustable.  

@@ -1,3 +1,6 @@
+> **Note:** The Botijela documentation has moved to the [Botijela dashboard](https://botijela.brejelinha.net/wiki). This wiki is kept as a historical archive.
+>
+---
 # Base command
 ## Description
 <img src="https://github.com/brejelinha/botijela-docs/blob/master/assets/eua.png" height="15px"> Base queue command, shows the queue with that name.  

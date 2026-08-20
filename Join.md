@@ -1,3 +1,6 @@
+> **Note:** The Botijela documentation has moved to the [Botijela dashboard](https://botijela.brejelinha.net/wiki). This wiki is kept as a historical archive.
+>
+---
 ## Description
 makes the bot join your channel (used only at channel [#botijela](https://www.twitch.tv/botijela))
 ## Usage
